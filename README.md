@@ -16,8 +16,6 @@ The **Virtual Position Resector** is a geolocation project that leverages survey
 
 The resection technique is then applied to calculate the camera's position when the image was captured.
 
-<video width="75%" controls autoplay>
-  <source src="https://files.catbox.moe/9nkz38.mp4" type="video/webm">
-  Your browser does not support the video tag.
-</video>
+## Demo
 
+[![Virtual Position Resector demo video](https://img.youtube.com/vi/tWhAZT1WH8U/hqdefault.jpg)](https://www.youtube.com/watch?v=tWhAZT1WH8U)
